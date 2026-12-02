@@ -1,11 +1,9 @@
-﻿
 name: Deploy House Vibe
 
 on:
   push:
     branches:
       - main
-  workflow_dispatch:
 
 permissions:
   contents: read
