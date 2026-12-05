@@ -1,18 +1,23 @@
-const menuToggle = document.getElementById("menuToggle");
-const navigation = document.getElementById("navigation");
+// House Vibe navigation
+
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
 
 menuToggle.addEventListener("click", () => {
-    const isOpen = navigation.classList.toggle("active");
-    menuToggle.setAttribute("aria-expanded", isOpen);
-    menuToggle.textContent = isOpen ? "✕" : "☰";
+    navLinks.classList.toggle("active");
 });
 
-document.querySelectorAll("#navigation a").forEach(link => {
+// Close mobile menu after selecting a link
+
+document.querySelectorAll(".nav-links a").forEach(link => {
     link.addEventListener("click", () => {
-        navigation.classList.remove("active");
-        menuToggle.textContent = "☰";
-        menuToggle.setAttribute("aria-expanded", "false");
+        navLinks.classList.remove("active");
     });
 });
 
-console.log("House Vibe is ready!");
+// Automatically update footer year
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+console.log("Welcome to House Vibe!");
