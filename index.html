@@ -4,307 +4,276 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="House Vibe - Your home for deep house, soulful house, DJs and music events.">
+    <meta name="description" content="House Vibe brings you the best of deep house, Afro house, music events and DJ culture. Discover artists and experience the vibe.">
+
+    <meta name="theme-color" content="#10091c">
 
     <title>House Vibe | Feel the Music</title>
 
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js" defer></script>
+    <script type="module" src="js/main.js"></script>
 </head>
 
 <body>
 
-<!-- HEADER -->
-<header class="header">
-    <nav class="navbar">
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">HOUSE VIBE</a>
 
-        <a href="#home" class="logo">
-            HOUSE<span>VIBE</span>
-        </a>
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="nav-links"
+                type="button">
+                ☰
+            </button>
 
-        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
-            ☰
-        </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#djs">Meet the DJs</a></li>
+                <li><a href="#discover">Discover Music</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-        <ul class="nav-links" id="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#events">Events</a></li>
-            <li><a href="#djs">Meet the DJs</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+    <main>
 
-    </nav>
-</header>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content container">
+                <p class="hero-tagline">WELCOME TO HOUSE VIBE</p>
 
-<main>
-
-<!-- HERO SECTION -->
-<section class="hero" id="home">
-
-    <div class="hero-content">
-
-        <p class="subtitle">WELCOME TO THE WORLD OF HOUSE MUSIC</p>
-
-        <h1>FEEL THE <span>VIBE.</span></h1>
-
-        <p>
-            Discover the rhythm, experience the energy
-            and connect through the love of house music.
-        </p>
-
-        <a href="#events" class="btn">Explore Events</a>
-
-    </div>
-
-</section>
-
-
-<!-- ABOUT SECTION -->
-<section class="about section" id="about">
-
-    <div class="section-heading">
-
-        <p class="subtitle">WHO WE ARE</p>
-
-        <h2>ABOUT <span>HOUSE VIBE</span></h2>
-
-    </div>
-
-    <p class="about-text">
-        House Vibe is a home for house music lovers.
-        We celebrate talented DJs, unforgettable events
-        and the beautiful connection that music creates.
-
-        Whether you love deep house, soulful house or
-        electronic sounds, there is a place for you here.
-    </p>
-
-</section>
-
-
-<!-- UPCOMING EVENTS SECTION -->
-<section class="events section" id="events">
-
-    <div class="section-heading">
-
-        <p class="subtitle">SAVE THE DATE</p>
-
-        <h2>UPCOMING <span>EVENTS</span></h2>
-
-        <p>Discover the next House Vibe experience.</p>
-
-    </div>
-
-    <div class="event-grid">
-
-        <!-- EVENT ONE -->
-        <article class="event-card">
-
-            <img
-                src="images/event1.jpg"
-                alt="Deep house music event"
-            >
-
-            <div class="event-info">
-
-                <p class="event-tag">DEEP HOUSE</p>
-
-                <h3>Deep House Sessions</h3>
+                <h1>Feel the Music.<br>Live the Vibe.</h1>
 
                 <p>
-                    Enjoy beautiful deep house sounds,
-                    talented DJs and unforgettable moments.
+                    Experience the rhythm of deep house, Afro house
+                    and unforgettable musical moments.
                 </p>
 
-                <a href="#contact" class="event-link">
-                    Enquire Now →
-                </a>
-
+                <a href="#events" class="btn">Explore Events</a>
             </div>
+        </section>
 
-        </article>
-
-
-        <!-- EVENT TWO -->
-        <article class="event-card">
-
-            <img
-                src="images/event2.jpg"
-                alt="Saturday night house music event"
-            >
-
-            <div class="event-info">
-
-                <p class="event-tag">SATURDAY EXPERIENCE</p>
-
-                <h3>Saturday Night Vibes</h3>
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2>About House Vibe</h2>
 
                 <p>
-                    Great music, amazing people and
-                    an incredible house music atmosphere.
+                    House Vibe is a space created for people who love
+                    house music, good energy and unforgettable
+                    experiences. We celebrate DJs, discover new music
+                    and bring music lovers together.
                 </p>
-
-                <a href="#contact" class="event-link">
-                    Enquire Now →
-                </a>
-
-            </div>
-
-        </article>
-
-
-        <!-- EVENT THREE -->
-        <article class="event-card">
-
-            <img
-                src="images/event3.jpg"
-                alt="Sunday soulful house music event"
-            >
-
-            <div class="event-info">
-
-                <p class="event-tag">SOULFUL HOUSE</p>
-
-                <h3>Sunday Soul Sessions</h3>
 
                 <p>
-                    Relax, connect and enjoy the beautiful
-                    sounds of soulful house music.
+                    From deep house to Afro house, House Vibe is
+                    where the rhythm connects us.
+                </p>
+            </div>
+        </section>
+
+        <!-- UPCOMING EVENTS -->
+        <section class="events section" id="events">
+            <div class="container">
+                <h2>Upcoming Events</h2>
+
+                <p>
+                    Discover music experiences and events worth
+                    looking forward to.
                 </p>
 
-                <a href="#contact" class="event-link">
-                    Enquire Now →
+                <div class="event-grid">
+
+                    <article class="event-card">
+                        <img
+                            src="images/event1.jpg"
+                            alt="House music event">
+
+                        <div class="event-info">
+                            <h3>Deep House Sessions</h3>
+                            <p>
+                                Enjoy smooth deep-house sounds
+                                and unforgettable energy.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <img
+                            src="images/event2.jpg"
+                            alt="Electronic music event">
+
+                        <div class="event-info">
+                            <h3>Afro House Experience</h3>
+                            <p>
+                                Celebrate Afro-house rhythms
+                                and soulful sounds.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <img
+                            src="images/event3.jpg"
+                            alt="Live DJ performance">
+
+                        <div class="event-info">
+                            <h3>House Vibe Nights</h3>
+                            <p>
+                                A night of music, connection
+                                and great performances.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- MEET THE DJS -->
+        <section class="djs section" id="djs">
+            <div class="container">
+                <h2>Meet the DJs</h2>
+
+                <p>
+                    Meet the talent bringing the House Vibe
+                    experience to life.
+                </p>
+
+                <div class="dj-grid">
+
+                    <article class="dj-card">
+                        <img
+                            src="images/dj.jpg"
+                            alt="DJ Black Velvet">
+
+                        <div class="dj-info">
+                            <h3>DJ Black Velvet</h3>
+                            <p>Deep House &amp; Soulful Grooves</p>
+                        </div>
+                    </article>
+
+                    <article class="dj-card">
+                        <img
+                            src="images/dj1.jpg"
+                            alt="DJ Soulwave">
+
+                        <div class="dj-info">
+                            <h3>DJ Soulwave</h3>
+                            <p>Afro House &amp; Melodic Sounds</p>
+                        </div>
+                    </article>
+
+                    <article class="dj-card">
+                        <img
+                            src="images/dj2.jpg"
+                            alt="DJ Deep Motion">
+
+                        <div class="dj-info">
+                            <h3>DJ Deep Motion</h3>
+                            <p>Underground &amp; Deep Rhythms</p>
+                        </div>
+                    </article>
+
+                    <article class="dj-card">
+                        <img
+                            src="images/dj3.jpg"
+                            alt="DJ Purple Haze">
+
+                        <div class="dj-info">
+                            <h3>DJ Purple Haze</h3>
+                            <p>Electronic &amp; Progressive House</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ARTIST DISCOVERY -->
+        <section class="discover section" id="discover">
+            <div class="container">
+
+                <h2>Discover Artists</h2>
+
+                <p>
+                    Search for music artists and explore
+                    information from different music databases.
+                </p>
+
+                <form id="artist-search-form" class="search-form">
+
+                    <label for="artist-search">
+                        Enter an artist name
+                    </label>
+
+                    <div class="search-controls">
+
+                        <input
+                            type="search"
+                            id="artist-search"
+                            placeholder="Try Black Coffee..."
+                            required
+                            minlength="2">
+
+                        <button class="btn" type="submit">
+                            Search
+                        </button>
+
+                    </div>
+                </form>
+
+                <p
+                    id="search-status"
+                    class="search-status"
+                    role="status"
+                    aria-live="polite">
+                </p>
+
+                <div
+                    id="artist-results"
+                    class="artist-grid">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2>Connect With House Vibe</h2>
+
+                <p>
+                    Love house music? Stay connected and
+                    be part of the House Vibe community.
+                </p>
+
+                <a href="mailto:housevibe@example.com" class="btn">
+                    Contact Us
                 </a>
-
             </div>
+        </section>
 
-        </article>
+    </main>
 
-    </div>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                &copy; <span id="year"></span> House Vibe.
+                All Rights Reserved.
+            </p>
 
-</section>
-
-
-<!-- MEET THE DJS SECTION -->
-<section class="djs section" id="djs">
-
-    <div class="section-heading">
-
-        <p class="subtitle">THE PEOPLE BEHIND THE MUSIC</p>
-
-        <h2>MEET THE <span>DJS</span></h2>
-
-        <p>
-            Meet the talented artists bringing the
-            House Vibe to life.
-        </p>
-
-    </div>
-
-    <div class="dj-grid">
-
-        <!-- DJ ONE -->
-        <article class="dj-card">
-
-            <img
-                src="images/dj1.jpg"
-                alt="DJ One"
-            >
-
-            <div class="dj-info">
-
-                <h3>DJ One</h3>
-
-                <p>Deep House DJ</p>
-
-            </div>
-
-        </article>
-
-
-        <!-- DJ TWO -->
-        <article class="dj-card">
-
-            <img
-                src="images/dj2.jpg"
-                alt="DJ Two"
-            >
-
-            <div class="dj-info">
-
-                <h3>DJ Two</h3>
-
-                <p>Soulful House DJ</p>
-
-            </div>
-
-        </article>
-
-
-        <!-- DJ THREE -->
-        <article class="dj-card">
-
-            <img
-                src="images/dj3.jpg"
-                alt="DJ Three"
-            >
-
-            <div class="dj-info">
-
-                <h3>DJ Three</h3>
-
-                <p>Afro House DJ</p>
-
-            </div>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-<!-- CONTACT SECTION -->
-<section class="contact section" id="contact">
-
-    <div class="section-heading">
-
-        <p class="subtitle">LET'S CONNECT</p>
-
-        <h2>GET IN <span>TOUCH</span></h2>
-
-    </div>
-
-    <p>
-        Love house music? Want to collaborate
-        or be part of our next event?
-    </p>
-
-    <a href="mailto:info@housevibe.com" class="btn">
-        Contact Us
-    </a>
-
-</section>
-
-</main>
-
-
-<!-- FOOTER -->
-<footer class="footer">
-
-    <a href="#home" class="logo">
-        HOUSE<span>VIBE</span>
-    </a>
-
-    <p>Feel the music. Live the vibe.</p>
-
-    <p>
-        &copy; <span id="year"></span>
-        House Vibe. All rights reserved.
-    </p>
-
-</footer>
+            <p>Feel the Music. Live the Vibe.</p>
+        </div>
+    </footer>
 
 </body>
 </html>
